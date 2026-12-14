@@ -1,3 +1,10 @@
+> **PROJECT PICKUP — December 13, 2026 (review candidate)**
+> Shared governing entrypoint: [Captain Brain](https://github.com/wayfarercaptain-crypto/captain-brain) and [Directory Steward](https://github.com/wayfarercaptain-crypto/captain-brain/blob/main/00_DIRECTORY_STEWARD.md). New [SOP register candidate / PR #116](https://github.com/wayfarercaptain-crypto/captain-brain/pull/116) is pending independent acceptance and adoption; existing canonical rules and local gates remain binding. Retrieve only this project's relevant sources, always check ToS/IP applicability, clarify consequential ambiguity before costly work, reuse valid evidence and preserve the exact next action. No redundant prompts, forms, tests or intermediate Founder downloads. $0 incremental expenditure.
+>
+> **Next steps:** Read [master blueprint](REAL_ESTATE_MASTER_BLUEPRINT.md). Next when explicitly authorized: evaluate one genuine candidate against the existing underwriting, reserve, acquisition and capital-waterfall rules using public or sanitized evidence. Preserve capital-first constraint; no purchase, loan application, personal financial records, private deal details or speculative income claims. Public-repository restrictions remain binding.
+>
+> **Tonight:** Preserve other builds; no automatic restart on quota reset. This is a dated navigation update, not a release or permission expansion. Original README follows unchanged.
+
 > [!IMPORTANT]
 > **FOUNDER-WIDE PRODUCTIVE OUTPUT SOP (2026-11-03):** [Read the canonical Productive Output Standard](https://github.com/wayfarercaptain-crypto/captain-brain/blob/main/PRODUCTIVE_OUTPUT_STANDARD.md) before substantive work. Applies to every AI agent, task, README, nested file and future project: READ CURRENT TRUTH → DEFINE TESTABLE USABLE OUTCOME → EXECUTE → VERIFY → CAPTURE EVIDENCE → NEXT STEP. Research, drafts and status comments are NOT shipped value. Track acceptance criteria, L0 activity / L1 build / L2 usable / L3 real outcome, founder time and exact blockers. Preserve existing authority/privacy/rollback rules; never store customer PII in GitHub. This pointer governs future nested docs without rewriting history.
 
