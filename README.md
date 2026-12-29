@@ -1,3 +1,5 @@
+> **Founder Structural Building Principle — Own the infrastructure, not the dependency.** Retain control of critical entry points, data and original assets; keep external providers replaceable through documented interfaces, portable formats, verified backups and practical exit plans. Favor simple, maintainable solutions; preserve security, rights, privacy and approval requirements. Applies to existing and future development.
+
 > **Operating standard — Context First, Results First:** Review current authoritative project records before work, respect established competency, avoid duplication, protect resources, preserve scope and deliver verified usable outcomes. Authorized agents must consult the internal governing directive before substantive work.
 
 > [!IMPORTANT]
