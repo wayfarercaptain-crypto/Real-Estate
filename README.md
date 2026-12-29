@@ -38,3 +38,35 @@ Only high-level architecture, research, public-source material, and sanitized ex
 ## Governing Principle
 
 > Build the asset base from surplus. Never weaken the operating engines to manufacture a real-estate portfolio.
+
+---
+
+## Founder's Footnote — Always Remember This Feeling
+
+**December 28, 2026**
+
+Never forget where we started, what we experienced, or why we are building these companies.
+
+Remember what it felt like to possess the experience, knowledge and willingness to improve a company, only to be dismissed because of your position within its hierarchy.
+
+Remember what it felt like to recognize problems, offer solutions and be told, directly or indirectly, to know your place.
+
+When we are in a position to hire, manage, mentor or lead others, we must never become the leadership that once frustrated us.
+
+A technician, apprentice, receptionist, developer or newly hired employee may recognize something that leadership has overlooked. Their title, compensation, seniority or position within the organization must never disqualify their ideas from meaningful consideration.
+
+Listen before dismissing. Evaluate ideas on their merits. Recognize talent. Create opportunities. Give people room to grow, contribute and demonstrate their capabilities.
+
+Never assume that ownership makes us the smartest person in the room.
+
+Remember that we once wanted someone to recognize our potential, give us an opportunity and invite us into the room. When we earn the ability to open that door for someone else, do not forget to do so.
+
+Success must never erase our humility, our appreciation for working people or our understanding of the struggles that brought us here.
+
+We are not building these companies merely to accumulate wealth. We are building them to create financial security, independence, meaningful opportunities and something worth passing on to others.
+
+**Never confuse being unfinished with being unqualified.**
+
+**Never become the reason someone else cannot reach their potential.**
+
+**Always remember this feeling.**
